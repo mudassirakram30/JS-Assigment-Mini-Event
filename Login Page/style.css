@@ -55,3 +55,8 @@ button {
     justify-content: center;
     align-items: center;
 }
+.pass-icon{
+    position: absolute;
+    margin-left: 220px;
+    margin-top: -40px;
+}
