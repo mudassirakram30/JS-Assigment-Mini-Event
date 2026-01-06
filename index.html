@@ -1,14 +1,36 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Java Assigment</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="Header.css">
 </head>
+
 <body>
-    <h1>Welcome to the Java Assignment Page</h1>
-  
+    <nav>
+        <div class="header">
+        <h1>Mini Events</h1>
+        <ul class="header-list">
+            <li class="header-li"><a href="index.html">Counter</a></li>
+            <li class="header-li"><a href="Login Page/index.html">Login Page</a></li>
+            <li class="header-li"><a href="Number Checker/index.html">Number Checker</a></li>
+        </div>
+    </nav>
+
+    <div class="Counter-Div">
+    <h1>Counter</h1>
+    <p class="value">0</p>
+
+    <button class="increament" onclick="increment()">+</button>
+    <button class="decreament" onclick="decrement()">-</button>
+    <button class="reset" onclick="resetCounter()">Reset</button>
+</div>
+
+
     <script src="script.js"></script>
 </body>
+
 </html>
